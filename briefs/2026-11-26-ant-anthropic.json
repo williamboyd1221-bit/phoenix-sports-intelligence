@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-26",
+  "asset": "ANT — Anthropic (ticker ANT, Nasdaq)",
+  "price": 82.60,
+  "entry_price": 80.255,
+  "leveraged_size_usd": 0.55,
+  "cost_basis_usd": 0.19,
+  "leverage": 2.9,
+  "unrealized_return_pct": 7.74,
+  "auto_close_take_profit": 88.21,
+  "auto_close_stop_loss": 72.17,
+  "liquidation_price": 69.045,
+  "risk_label": "Low risk · 43% buffer",
+  "long_liquidations_below_usd": 33400000,
+  "largest_long_cluster": {"price": 79.29, "usd": 2500000},
+  "short_liquidations_above_usd": 17700000,
+  "largest_short_cluster": {"price": 87.64, "usd": 2600000},
+  "technicals": {
+    "rsi": "high 20s (oversold)",
+    "vs_major_averages": "below all",
+    "fear_index": 11
+  },
+  "range_expectation": "chop 74–88 pending Bitcoin near 60K",
+  "one_line_read": "Oversold bounce candidate; 88 short squeeze is the upside trigger, 74 is the floor.",
+  "source": "Kalshi portfolio + Binance liquidation heatmap + market data 2026-11-26",
+  "demo_standard": "before video, workflow running, after video, timestamp, link — pending"
+}
